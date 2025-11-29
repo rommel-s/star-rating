@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background-color: #1b1b1b;
+
+  justify-content: center;
+  align-items: center;
+  display: flex;
+
+  padding: 20px;
+}

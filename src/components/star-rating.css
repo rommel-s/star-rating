@@ -1,0 +1,27 @@
+.active {
+  color: gold;
+  filter: drop-shadow(0 0 2px gold);
+}
+
+.inactive {
+  color: gray;
+}
+
+.star-rating {
+  background-color: #2c2c2c;
+  padding: 50px;
+
+  border-radius: 40px;
+  border: 2px solid #444;
+
+  align-items: center;
+  justify-content: center;
+  display: flex;
+
+  margin-top: 30vh;
+}
+
+.star-rating:hover {
+  cursor: pointer;
+  filter: drop-shadow(0 0 5px rgb(37, 37, 37));
+}
